@@ -51,5 +51,5 @@ See `evidence/README.md`. Do not publish console screenshots containing credenti
 
 ## AI use note
 
-AI assistance was used to draft and organize the README, deployment notes, architecture description, and report. The project owner reviewed and must verify all AWS settings, application results, prices, and screenshots before submission.
+AI assistance was used to draft and organize the README, deployment notes, architecture description, and report. The project owner reviewed and must verify all AWS settings, application results, prices, and screenshots before submission.  (Use Chat GPT)
 
